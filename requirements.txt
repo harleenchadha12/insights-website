@@ -1,0 +1,6 @@
+snowflake-connector-python
+streamlit==1.46.0
+cryptography
+pandas
+streamlit_extras
+streamlit_option_menu
